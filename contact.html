@@ -1,0 +1,217 @@
+<html>
+
+<head>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <!-- navbarl................. -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary m-2">
+        <div class="container-fluid bg-info-subtle">
+            <a class="navbar-brand text central" href="#">
+                Personal Information</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse text " id="navbarSupportedContent">
+                <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="hom.html">Home page</a>
+                    </li>
+
+                    </li>
+                    <a class="nav-link active" aria-current="page" href="about.html">About page</a>
+                    </li>
+                    <a class="nav-link active" aria-current="page" href="potfilio.html">Portfolio page</a>
+                    </li>
+
+
+                    <a class="nav-link active" aria-current="page" href="service.html">Service Page</a>
+                    </li>
+                    <a class="nav-link active" aria-current="page" href="contact.html">Contact page</a>
+                    </li>
+
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- sloder,,,,,,,,,,,,,,,,, -->
+    <div class="container my-3">
+        <div class="card text-bg-dark">
+            <img src="dd.jpg" class="card-img" alt="...">
+            <div class="card-img-overlay">
+                <h5 class="card-title"></h5>
+
+            </div>
+        </div>
+    </div>
+
+  <!--,,,,,,,,,,,,,,,,, bio///////////// -->
+
+    <h1 class="bg-warning-subtle p-3 text-center rounded-3"> Contact page</h1>
+  
+
+
+
+
+
+    <!--,,,,,,,,,,,,,,,,,,,from,, contact.............. -->
+    <div class="container text-center my-5">
+        <h1 class="text-bg-primary p-3 text-center rounded-4">Direct Contact Infomation Section</h1>
+        <div class=" row">
+            <div class="col md 04">
+                <img src="dd.jpg" class="img-fluid">
+            </div>
+            <div class="col md 08">
+
+
+                <div class="container">
+                    <form id="form" class="row g-3 needs-validation" novalidate>
+                        <input type="text" class="form-control" id="validationCustom01" placeholder="Enter Name"
+                            required>
+                        <input type="email" class="form-control" id="validationCustom01" placeholder="jsdh@gmai....."
+                            required>
+                        <input type="number" class="form-control" id="validationCustom01"
+                            placeholder="01235488.........." required>
+                         <div class="mb-3">
+          <label for="message" class="form-label"></label>
+          <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+        </div>
+                         <div class="mb-3">
+          <label for="file" class="form-label"></label>
+          <input class="form-control" type="file" id="file" name="file">
+        </div>
+                        <button class="btn btn-primary" type="submit">Submit form</button>
+
+                    </form>
+
+                </div>
+
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <script>
+        form.onsubmit = event => {
+            if (!form.checkValidity()) {
+                event.preventDefault()
+                form.classList.add('was-validated')
+            } else alert("CAT is cute")
+
+        }
+    </script>
+
+
+
+    <!-- Personal Information -->
+    <div class="container my-5">
+        <h3 class="text-center bg-info my-5 hb p-2 text-white">Personal Information</h3>
+
+        <!-- Centered Image -->
+        <img src="kk.webp" alt="Profile Image" class="p-profile h-50 w-50 img-fluid rounded-5 d-block mx-auto">
+
+        <div class="row text-center my-5">
+
+            <!-- Left Side -->
+            <div class="col-md-6">
+                <div class="mb-3">
+                    <p><strong>Name</strong></p>
+                    <p>Mohua Akter</p>
+                </div>
+
+                <div class="mb-3">
+                    <p><strong>Email</strong></p>
+                    <p>mohua2fj@gmail.com</p>
+                </div>
+
+                <div class="mb-3">
+                    <p><strong>Address</strong></p>
+                    <p>Uttara, Dhaka</p>
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="col-md-6">
+                <div class="mb-3">
+                    <p><strong>Education</strong></p>
+                    <p>Dhaka University</p>
+                </div>
+
+                <div class="mb-3">
+                    <p><strong>Profession</strong></p>
+                    <p>Web Design Developer</p>
+                </div>
+
+                <div class="mb-3">
+                    <p><strong>Contact</strong></p>
+                    <p>4687607895</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+        <!-- Optional Social Links -->
+        <div class="text-center mt-4 my-5 bg-warning-subtle">
+            <h6 class="mb-3">Follow Me</h6>
+            <a href="#" class="btn btn-outline-primary btn-sm mx-1">Facebook</a>
+            <a href="#" class="btn btn-outline-dark btn-sm mx-1">LinkedIn</a>
+            <a href="#" class="btn btn-outline-danger btn-sm mx-1">GitHub</a>
+        </div>
+
+    </div>
+
+    <!--.................. map............... -->
+     <h3 class="text-bg-primary p-3 text-center rounded-3">Google Map</h3>
+
+    <div class="contrainer my-4 bg-opacity-75 text-center "><iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3648.4220203642776!2d90.378395375006!3d23.87464937858575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c558755d821f%3A0xed7a7e78d1964591!2sSIMEC%20Institute%20of%20Technology!5e0!3m2!1sen!2sbd!4v1774342796531!5m2!1sen!2sbd"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </div>
+
+
+
+    <!-- foot,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, -->
+    <footer>
+
+        <div class="text-bg-primary p-3 text-center">Primary with contrasting color</div>
+
+    </footer>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
